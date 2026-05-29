@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AGB – Voltage App</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600&display=swap');
+  :root { --bg:#0a0c0f; --surface:#13171d; --border:rgba(255,255,255,0.07); --neon:#00e5a0; --red:#e53935; --text:#e8eaf0; --text2:rgba(232,234,240,0.5); }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:var(--bg); color:var(--text); font-family:'Inter',sans-serif; font-size:15px; line-height:1.7; }
+  body::before { content:''; position:fixed; top:-150px; right:-150px; width:400px; height:400px; background:radial-gradient(circle,rgba(229,57,53,0.04) 0%,transparent 70%); pointer-events:none; }
+  .container { max-width:720px; margin:0 auto; padding:60px 24px 80px; position:relative; z-index:1; }
+  .header { margin-bottom:48px; padding-bottom:32px; border-bottom:1px solid var(--border); }
+  .app-badge { display:inline-flex; align-items:center; gap:8px; background:rgba(229,57,53,0.08); border:1px solid rgba(229,57,53,0.2); border-radius:20px; padding:6px 14px; margin-bottom:20px; }
+  .app-badge .dot { width:6px; height:6px; background:var(--red); border-radius:50%; box-shadow:0 0 6px var(--red); }
+  .app-badge span { font-size:11px; font-weight:600; color:var(--red); letter-spacing:1px; text-transform:uppercase; }
+  h1 { font-family:'Bebas Neue',sans-serif; font-size:clamp(36px,6vw,56px); letter-spacing:2px; line-height:1; margin-bottom:12px; }
+  .meta { font-size:13px; color:var(--text2); }
+  .section { background:var(--surface); border:1px solid var(--border); border-radius:16px; padding:28px; margin-bottom:16px; }
+  .section-num { font-size:10px; font-weight:700; color:var(--red); letter-spacing:1.5px; text-transform:uppercase; margin-bottom:8px; }
+  h2 { font-size:17px; font-weight:600; color:var(--text); margin-bottom:14px; }
+  p { color:rgba(232,234,240,0.75); margin-bottom:12px; font-size:14px; }
+  p:last-child { margin-bottom:0; }
+  ul { list-style:none; margin:10px 0; }
+  ul li { font-size:14px; color:rgba(232,234,240,0.75); padding:5px 0 5px 18px; position:relative; }
+  ul li::before { content:'–'; position:absolute; left:0; color:var(--neon); }
+  a { color:var(--neon); text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  .highlight { background:rgba(229,57,53,0.06); border-left:3px solid var(--red); border-radius:0 8px 8px 0; padding:14px 16px; margin:14px 0; font-size:13px; color:rgba(232,234,240,0.7); }
+  .footer { margin-top:48px; padding-top:24px; border-top:1px solid var(--border); text-align:center; font-size:12px; color:var(--text2); }
+  .footer strong { color:var(--neon); font-family:'Bebas Neue',sans-serif; font-size:18px; letter-spacing:2px; display:block; margin-bottom:6px; }
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <div class="app-badge"><span class="dot"></span><span>Voltage App</span></div>
+    <h1>Nutzungs&shy;bedingungen</h1>
+    <p class="meta">Stand: Mai 2026 · Denis Hempe</p>
+  </div>
+
+  <div class="section">
+    <div class="section-num">§ 1</div>
+    <h2>Geltungsbereich</h2>
+    <p>Diese Nutzungsbedingungen gelten für die Nutzung der App „Voltage" (nachfolgend „App"), bereitgestellt von Denis Hempe, Kelzstr. 40, 07318 Saalfeld (nachfolgend „Anbieter").</p>
+    <p>Mit der Installation und Nutzung der App erklärst du dich mit diesen Nutzungsbedingungen einverstanden.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-num">§ 2</div>
+    <h2>Leistungsumfang</h2>
+    <p>Die App bietet folgende Funktionen:</p>
+    <ul>
+      <li>Rock-News aus öffentlichen RSS-Quellen</li>
+      <li>Live-Radio-Streams von Drittanbietern</li>
+      <li>Tägliches Rock-Quiz mit Trophäen-System</li>
+      <li>Rock-Geschichte (historische Events)</li>
+      <li>Community-Funktion (Posts, Likes, Kommentare) nach Anmeldung</li>
+      <li>Song des Tages mit YouTube-Verlinkung</li>
+    </ul>
+    <p>Der Anbieter behält sich vor, den Funktionsumfang jederzeit zu ändern, zu erweitern oder einzuschränken.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-num">§ 3</div>
+    <h2>Registrierung & Community</h2>
+    <p>Die Nutzung der Community-Funktion setzt eine Anmeldung mit einem Google-Konto voraus. Du bist für alle Inhalte verantwortlich, die du in der Community veröffentlichst.</p>
+    <div class="highlight">
+      Verboten sind Inhalte die beleidigend, diskriminierend, gewaltverherrlichend, pornografisch oder anderweitig rechtswidrig sind. Der Anbieter behält sich vor, solche Inhalte ohne Vorankündigung zu löschen und betreffende Konten zu sperren.
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-num">§ 4</div>
+    <h2>Nutzungsrechte</h2>
+    <p>Der Anbieter gewährt dir ein nicht-exklusives, nicht übertragbares Recht zur Nutzung der App für private, nicht-kommerzielle Zwecke.</p>
+    <ul>
+      <li>Reverse Engineering der App ist nicht gestattet</li>
+      <li>Die App darf nicht kopiert oder weitervertrieben werden</li>
+      <li>Automatisierter Zugriff (Bots, Scraper) ist verboten</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <div class="section-num">§ 5</div>
+    <h2>Drittinhalte & externe Links</h2>
+    <p>Die App zeigt Inhalte von Drittanbietern (News-RSS-Feeds, Radio-Streams, YouTube-Links). Der Anbieter hat keinen Einfluss auf diese Inhalte und übernimmt keine Haftung dafür.</p>
+    <p>Beim Öffnen externer Links (z. B. YouTube) gelten die Nutzungsbedingungen des jeweiligen Anbieters.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-num">§ 6</div>
+    <h2>Verfügbarkeit</h2>
+    <p>Der Anbieter strebt eine hohe Verfügbarkeit der App an, übernimmt jedoch keine Garantie für eine ununterbrochene Verfügbarkeit. Wartungsarbeiten oder technische Störungen können zu vorübergehenden Einschränkungen führen.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-num">§ 7</div>
+    <h2>Haftungsbeschränkung</h2>
+    <p>Die App wird „wie sie ist" bereitgestellt. Der Anbieter haftet nicht für Schäden, die durch die Nutzung der App entstehen, soweit diese nicht auf Vorsatz oder grober Fahrlässigkeit beruhen.</p>
+    <p>Für die Richtigkeit der angezeigten News-Inhalte und Radio-Streams übernimmt der Anbieter keine Gewähr, da diese von Drittanbietern stammen.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-num">§ 8</div>
+    <h2>In-App-Käufe</h2>
+    <p>Die App ist aktuell kostenlos. Zukünftige In-App-Käufe werden über den Google Play Store abgewickelt. Käufe sind nach Abschluss grundsätzlich nicht erstattungsfähig, sofern nicht gesetzlich anders vorgesehen.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-num">§ 9</div>
+    <h2>Änderungen der AGB</h2>
+    <p>Der Anbieter behält sich vor, diese Nutzungsbedingungen jederzeit zu ändern. Wesentliche Änderungen werden in der App kommuniziert. Die weitere Nutzung der App nach Bekanntgabe von Änderungen gilt als Zustimmung.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-num">§ 10</div>
+    <h2>Anwendbares Recht & Kontakt</h2>
+    <p>Es gilt deutsches Recht. Bei Fragen oder Beschwerden wende dich an:</p>
+    <p><a href="mailto:voltagefanapp@gmail.com">voltagefanapp@gmail.com</a></p>
+  </div>
+
+  <div class="footer">
+    <strong>VOLTAGE</strong>
+    Rock News · Radio · Community<br>
+    © 2026 Denis Hempe · <a href="mailto:voltagefanapp@gmail.com">voltagefanapp@gmail.com</a>
+  </div>
+</div>
+</body>
+</html>

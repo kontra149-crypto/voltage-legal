@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FAQ – Voltage App</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600&display=swap');
+  :root { --bg:#0a0c0f; --surface:#13171d; --border:rgba(255,255,255,0.07); --neon:#00e5a0; --text:#e8eaf0; --text2:rgba(232,234,240,0.5); }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:var(--bg); color:var(--text); font-family:'Inter',sans-serif; font-size:15px; line-height:1.7; }
+  body::before { content:''; position:fixed; bottom:-200px; left:-100px; width:400px; height:400px; background:radial-gradient(circle,rgba(0,229,160,0.05) 0%,transparent 70%); pointer-events:none; }
+  .container { max-width:720px; margin:0 auto; padding:60px 24px 80px; position:relative; z-index:1; }
+  .header { margin-bottom:48px; padding-bottom:32px; border-bottom:1px solid var(--border); }
+  .app-badge { display:inline-flex; align-items:center; gap:8px; background:rgba(0,229,160,0.08); border:1px solid rgba(0,229,160,0.2); border-radius:20px; padding:6px 14px; margin-bottom:20px; }
+  .app-badge .dot { width:6px; height:6px; background:var(--neon); border-radius:50%; box-shadow:0 0 6px var(--neon); }
+  .app-badge span { font-size:11px; font-weight:600; color:var(--neon); letter-spacing:1px; text-transform:uppercase; }
+  h1 { font-family:'Bebas Neue',sans-serif; font-size:clamp(36px,6vw,56px); letter-spacing:2px; line-height:1; margin-bottom:12px; }
+  .meta { font-size:13px; color:var(--text2); }
+  .faq-item { background:var(--surface); border:1px solid var(--border); border-radius:16px; margin-bottom:12px; overflow:hidden; }
+  .faq-q { padding:20px 24px; cursor:pointer; display:flex; justify-content:space-between; align-items:center; gap:16px; user-select:none; }
+  .faq-q:hover { background:rgba(255,255,255,0.02); }
+  .faq-q span { font-size:15px; font-weight:600; color:var(--text); }
+  .faq-icon { width:24px; height:24px; flex-shrink:0; display:flex; align-items:center; justify-content:center; background:rgba(0,229,160,0.1); border-radius:50%; color:var(--neon); font-size:16px; transition:transform 0.25s; }
+  .faq-item.open .faq-icon { transform:rotate(45deg); }
+  .faq-a { max-height:0; overflow:hidden; transition:max-height 0.35s ease, padding 0.25s; }
+  .faq-item.open .faq-a { max-height:400px; }
+  .faq-a-inner { padding:0 24px 20px; font-size:14px; color:rgba(232,234,240,0.72); line-height:1.7; border-top:1px solid var(--border); padding-top:16px; }
+  a { color:var(--neon); text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  .footer { margin-top:48px; padding-top:24px; border-top:1px solid var(--border); text-align:center; font-size:12px; color:var(--text2); }
+  .footer strong { color:var(--neon); font-family:'Bebas Neue',sans-serif; font-size:18px; letter-spacing:2px; display:block; margin-bottom:6px; }
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <div class="app-badge"><span class="dot"></span><span>Voltage App</span></div>
+    <h1>FAQ</h1>
+    <p class="meta">Häufig gestellte Fragen</p>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-q"><span>Was ist Voltage?</span><div class="faq-icon">+</div></div>
+    <div class="faq-a"><div class="faq-a-inner">Voltage ist eine kostenlose Rock-Fan-App für Android. Sie bietet Rock-News, Live-Radio, ein tägliches Rock-Quiz, Rock-Geschichte, eine Fan-Community und mehr — alles für Rock-Fans weltweit.</div></div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-q"><span>Ist die App kostenlos?</span><div class="faq-icon">+</div></div>
+    <div class="faq-a"><div class="faq-a-inner">Ja, Voltage ist aktuell komplett kostenlos. In Zukunft können optionale In-App-Käufe für Premium-Features hinzukommen. Die Kern-Funktionen bleiben dauerhaft kostenlos.</div></div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-q"><span>Muss ich mich anmelden?</span><div class="faq-icon">+</div></div>
+    <div class="faq-a"><div class="faq-a-inner">Nein. Du kannst News lesen, Radio hören, das Quiz spielen und die Rock-Geschichte erkunden — alles ohne Anmeldung. Nur für die Community-Funktion (Posts, Likes, Kommentare) ist ein Google-Login erforderlich.</div></div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-q"><span>Welche Daten werden gespeichert?</span><div class="faq-icon">+</div></div>
+    <div class="faq-a"><div class="faq-a-inner">Bei der Anmeldung werden dein Google-Name, deine E-Mail und dein Profilbild gespeichert. Deine Posts und Kommentare in der Community werden in Firebase Firestore gespeichert. App-Einstellungen werden lokal auf deinem Gerät gespeichert. Mehr dazu in unserer <a href="datenschutz.html">Datenschutzerklärung</a>.</div></div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-q"><span>Wie kann ich mein Konto löschen?</span><div class="faq-icon">+</div></div>
+    <div class="faq-a"><div class="faq-a-inner">Du kannst dich jederzeit in den Einstellungen abmelden. Zur vollständigen Löschung deiner Daten schreibe uns an <a href="mailto:voltagefanapp@gmail.com">voltagefanapp@gmail.com</a> — wir löschen deine Daten innerhalb von 7 Tagen.</div></div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-q"><span>Die App startet nicht / stürzt ab</span><div class="faq-icon">+</div></div>
+    <div class="faq-a"><div class="faq-a-inner">Versuche die App zu schließen und neu zu starten. Falls das Problem weiterhin besteht, deinstalliere die App und installiere sie erneut aus dem Play Store. Bei anhaltenden Problemen melde dich unter <a href="mailto:voltagefanapp@gmail.com">voltagefanapp@gmail.com</a>.</div></div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-q"><span>Wie melde ich einen Bug oder gebe Feedback?</span><div class="faq-icon">+</div></div>
+    <div class="faq-a"><div class="faq-a-inner">Schreib uns einfach eine E-Mail an <a href="mailto:voltagefanapp@gmail.com">voltagefanapp@gmail.com</a> — wir freuen uns über jedes Feedback und jeden Hinweis auf Fehler. 🤘</div></div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-q"><span>Gibt es Voltage auch für iOS?</span><div class="faq-icon">+</div></div>
+    <div class="faq-a"><div class="faq-a-inner">Aktuell ist Voltage nur für Android verfügbar. Eine iOS-Version ist für die Zukunft geplant, aber noch kein konkretes Datum festgelegt.</div></div>
+  </div>
+
+  <div class="footer">
+    <strong>VOLTAGE</strong>
+    Rock News · Radio · Community<br>
+    © 2026 Denis Hempe · <a href="mailto:voltagefanapp@gmail.com">voltagefanapp@gmail.com</a>
+  </div>
+</div>
+
+<script>
+  document.querySelectorAll('.faq-q').forEach(q => {
+    q.addEventListener('click', () => {
+      const item = q.parentElement;
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+      if (!isOpen) item.classList.add('open');
+    });
+  });
+</script>
+</body>
+</html>
