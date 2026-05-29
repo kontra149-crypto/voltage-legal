@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Datenschutzerklärung – Voltage App</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600&display=swap');
+
+  :root {
+    --bg: #0a0c0f;
+    --surface: #13171d;
+    --border: rgba(255,255,255,0.07);
+    --neon: #00e5a0;
+    --red: #e53935;
+    --text: #e8eaf0;
+    --text2: rgba(232,234,240,0.5);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    line-height: 1.7;
+    min-height: 100vh;
+  }
+
+  /* Ambient glow */
+  body::before {
+    content: '';
+    position: fixed;
+    top: -200px; left: -200px;
+    width: 500px; height: 500px;
+    background: radial-gradient(circle, rgba(0,229,160,0.06) 0%, transparent 70%);
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  .container {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 60px 24px 80px;
+    position: relative;
+    z-index: 1;
+  }
+
+  /* Header */
+  .header {
+    margin-bottom: 48px;
+    padding-bottom: 32px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .app-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(0,229,160,0.08);
+    border: 1px solid rgba(0,229,160,0.2);
+    border-radius: 20px;
+    padding: 6px 14px;
+    margin-bottom: 20px;
+  }
+
+  .app-badge .dot {
+    width: 6px; height: 6px;
+    background: var(--neon);
+    border-radius: 50%;
+    box-shadow: 0 0 6px var(--neon);
+  }
+
+  .app-badge span {
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--neon);
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+
+  h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(36px, 6vw, 56px);
+    letter-spacing: 2px;
+    color: var(--text);
+    line-height: 1;
+    margin-bottom: 12px;
+  }
+
+  .meta {
+    font-size: 13px;
+    color: var(--text2);
+  }
+
+  /* Sections */
+  .section {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 28px;
+    margin-bottom: 16px;
+  }
+
+  .section-num {
+    font-size: 10px;
+    font-weight: 700;
+    color: var(--neon);
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+
+  h2 {
+    font-size: 17px;
+    font-weight: 600;
+    color: var(--text);
+    margin-bottom: 14px;
+  }
+
+  p {
+    color: rgba(232,234,240,0.75);
+    margin-bottom: 12px;
+    font-size: 14px;
+  }
+
+  p:last-child { margin-bottom: 0; }
+
+  ul {
+    list-style: none;
+    margin: 10px 0;
+  }
+
+  ul li {
+    font-size: 14px;
+    color: rgba(232,234,240,0.75);
+    padding: 5px 0 5px 18px;
+    position: relative;
+  }
+
+  ul li::before {
+    content: '–';
+    position: absolute;
+    left: 0;
+    color: var(--neon);
+  }
+
+  a {
+    color: var(--neon);
+    text-decoration: none;
+  }
+
+  a:hover { text-decoration: underline; }
+
+  .highlight {
+    background: rgba(0,229,160,0.06);
+    border-left: 3px solid var(--neon);
+    border-radius: 0 8px 8px 0;
+    padding: 14px 16px;
+    margin: 14px 0;
+    font-size: 14px;
+    color: rgba(232,234,240,0.8);
+  }
+
+  .footer {
+    margin-top: 48px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+    text-align: center;
+    font-size: 12px;
+    color: var(--text2);
+  }
+
+  .footer strong {
+    color: var(--neon);
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 18px;
+    letter-spacing: 2px;
+    display: block;
+    margin-bottom: 6px;
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <div class="header">
+    <div class="app-badge">
+      <span class="dot"></span>
+      <span>Voltage App</span>
+    </div>
+    <h1>Datenschutz&shy;erklärung</h1>
+    <p class="meta">Stand: Mai 2026 · Denis Hempe</p>
+  </div>
+
+  <div class="section">
+    <div class="section-num">01</div>
+    <h2>Verantwortlicher</h2>
+    <p>
+      Denis Hempe<br>
+      Kelzstr. 40<br>
+      07318 Saalfeld<br>
+      Deutschland<br>
+      E-Mail: <a href="mailto:voltagefanapp@gmail.com">voltagefanapp@gmail.com</a>
+    </p>
+  </div>
+
+  <div class="section">
+    <div class="section-num">02</div>
+    <h2>Welche Daten wir erheben</h2>
+    <p>Die Voltage App erhebt nur Daten, die für den Betrieb der App notwendig sind:</p>
+    <ul>
+      <li>Google-Konto-Daten (Name, E-Mail-Adresse, Profilbild) bei freiwilliger Anmeldung</li>
+      <li>Von dir erstellte Community-Posts und Kommentare</li>
+      <li>App-Einstellungen (Theme, Lautstärke etc.) — lokal auf deinem Gerät gespeichert</li>
+      <li>Anonyme Nutzungsstatistiken über Google Firebase Analytics</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <div class="section-num">03</div>
+    <h2>Google Sign-In & Firebase</h2>
+    <p>Die App nutzt Google Sign-In für die optionale Anmeldung sowie Firebase-Dienste von Google LLC (1600 Amphitheatre Parkway, Mountain View, CA 94043, USA):</p>
+    <ul>
+      <li><strong>Firebase Authentication</strong> — für die sichere Anmeldung</li>
+      <li><strong>Cloud Firestore</strong> — zur Speicherung von Community-Posts</li>
+      <li><strong>Firebase Analytics</strong> — anonyme Nutzungsstatistiken</li>
+    </ul>
+    <div class="highlight">
+      Die Anmeldung mit Google ist vollständig freiwillig. Alle App-Funktionen außer der Community können ohne Anmeldung genutzt werden.
+    </div>
+    <p>Datenschutzerklärung von Google: <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></p>
+  </div>
+
+  <div class="section">
+    <div class="section-num">04</div>
+    <h2>Zweck der Datenverarbeitung</h2>
+    <ul>
+      <li>Bereitstellung der Community-Funktion (Posts, Likes, Kommentare)</li>
+      <li>Anzeige personalisierter Inhalte (z. B. dein Profil in der Community)</li>
+      <li>Verbesserung der App auf Basis anonymer Nutzungsdaten</li>
+    </ul>
+    <p>Rechtsgrundlage: Art. 6 Abs. 1 lit. a DSGVO (Einwilligung) sowie Art. 6 Abs. 1 lit. b DSGVO (Vertragserfüllung).</p>
+  </div>
+
+  <div class="section">
+    <div class="section-num">05</div>
+    <h2>Datenweitergabe</h2>
+    <p>Deine Daten werden nicht an Dritte verkauft. Eine Weitergabe erfolgt ausschließlich an:</p>
+    <ul>
+      <li>Google LLC (Firebase-Dienste, wie oben beschrieben)</li>
+      <li>Behörden, sofern wir gesetzlich dazu verpflichtet sind</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <div class="section-num">06</div>
+    <h2>Speicherdauer</h2>
+    <p>Community-Posts werden so lange gespeichert, bis du sie selbst löschst oder dein Konto entfernst. Lokale App-Einstellungen verbleiben auf deinem Gerät und können jederzeit durch Deinstallation der App gelöscht werden.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-num">07</div>
+    <h2>Deine Rechte</h2>
+    <p>Nach der DSGVO hast du folgende Rechte:</p>
+    <ul>
+      <li>Auskunft über gespeicherte Daten (Art. 15 DSGVO)</li>
+      <li>Berichtigung unrichtiger Daten (Art. 16 DSGVO)</li>
+      <li>Löschung deiner Daten (Art. 17 DSGVO)</li>
+      <li>Einschränkung der Verarbeitung (Art. 18 DSGVO)</li>
+      <li>Widerspruch gegen die Verarbeitung (Art. 21 DSGVO)</li>
+      <li>Beschwerde bei der zuständigen Aufsichtsbehörde</li>
+    </ul>
+    <p>Zur Ausübung deiner Rechte wende dich an: <a href="mailto:voltagefanapp@gmail.com">voltagefanapp@gmail.com</a></p>
+  </div>
+
+  <div class="section">
+    <div class="section-num">08</div>
+    <h2>In-App-Käufe</h2>
+    <p>Die App ist aktuell kostenlos. Zukünftig geplante In-App-Käufe werden über den Google Play Store abgewickelt. Es gelten die Datenschutzbestimmungen von Google.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-num">09</div>
+    <h2>Änderungen dieser Erklärung</h2>
+    <p>Wir behalten uns vor, diese Datenschutzerklärung bei Bedarf zu aktualisieren. Die jeweils aktuelle Version ist in der App und auf dieser Seite verfügbar. Wesentliche Änderungen werden dir in der App mitgeteilt.</p>
+  </div>
+
+  <div class="footer">
+    <strong>VOLTAGE</strong>
+    Rock News · Radio · Community<br>
+    © 2026 Denis Hempe · <a href="mailto:voltagefanapp@gmail.com">voltagefanapp@gmail.com</a>
+  </div>
+
+</div>
+</body>
+</html>
